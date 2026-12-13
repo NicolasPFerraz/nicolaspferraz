@@ -6,6 +6,12 @@ Busco meu primeiro estágio em desenvolvimento de software. Tenho interesse em b
 
 ## Projetos
 
+### [Menuka](https://github.com/NicolasPFerraz/menuka)
+
+Desenvolvi uma API para restaurantes gerenciarem cardápios e pedidos. Cada restaurante é identificado pelo domínio da requisição. A API também permite calcular taxas de entrega e atribuir pedidos a entregadores. O repositório reúne o back-end e a interface em React.
+
+**Tecnologias** — TypeScript, Node.js, Express, Prisma, PostgreSQL e React.
+
 ### [Barbearia API](https://github.com/NicolasPFerraz/barbearia-api)
 
 API para consultar horários disponíveis e agendar atendimentos. O projeto inclui autenticação de administradores e separa as rotas, os controladores e as regras de negócio.
